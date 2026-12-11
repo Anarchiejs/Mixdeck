@@ -6,11 +6,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [semantic versioning](https://semver.org/).
 
 There is no published release yet. The assembly version in `Directory.Build.props` is 0.1.0.
+0.1.0 is neither published nor signed: no `v0.1.0` tag exists, and the release link below does not resolve yet.
 GitHub Releases are created only when a `v*` tag is pushed, and that tag needs a matching `## [X.Y.Z]` section below.
 
 ## [Unreleased]
 
 ## [0.1.0] - 2026-11-13
+
+Not published and not signed. The date is when this section was written, not a release date.
 
 ### Added
 

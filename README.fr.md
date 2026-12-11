@@ -11,7 +11,7 @@
 
 Mixdeck pilote l'audio que vous utilisez. Sous Windows, c'est une application de barre des tâches (C# / .NET 10, WinUI 3, non empaquetée, x64) pour [Voicemeeter](https://vb-audio.com/Voicemeeter/). Sous macOS, le même cœur tourne dans une fenêtre Avalonia et parle à Core Audio. Voicemeeter lui-même reste réservé à Windows. Les plateformes prises en charge sont Windows et macOS.
 
-**État.** Préversion. La version d'assembly dans `Directory.Build.props` est **0.1.0**. Aucune publication GitHub Releases n'existe encore. L'application compile, démarre et pilote Voicemeeter. Tant que la [signature Azure Trusted Signing](docs/SIGNATURE.md) n'est pas configurée, l'installateur n'est **pas signé** : SmartScreen avertit au premier lancement.
+**État.** Préversion. La version d'assembly dans `Directory.Build.props` est **0.1.0**. La 0.1.0 n'est **ni publiée ni signée** : aucune publication GitHub Releases n'existe encore. L'application compile, démarre et pilote Voicemeeter. Tant que la [signature Azure Trusted Signing](docs/SIGNATURE.md) n'est pas configurée, l'installateur n'est **pas signé** : SmartScreen avertit au premier lancement.
 
 Mixdeck n'est pas affilié à VB-Audio ni à Image-Line.
 

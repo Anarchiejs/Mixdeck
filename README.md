@@ -11,7 +11,7 @@
 
 Mixdeck controls the audio you are using. On Windows it is a tray app (C# / .NET 10, WinUI 3, unpackaged, x64) for [Voicemeeter](https://vb-audio.com/Voicemeeter/). On macOS the same core runs in an Avalonia window and talks to Core Audio. Voicemeeter itself stays Windows-only. Supported platforms are Windows and macOS.
 
-**Status.** Pre-release. The assembly version in `Directory.Build.props` is **0.1.0**. Nothing has been published to GitHub Releases yet. The app builds, starts, and drives Voicemeeter. Installers produced before [Azure Trusted Signing](docs/SIGNATURE.md) is configured are **unsigned**, so Windows SmartScreen warns on first launch.
+**Status.** Pre-release. The assembly version in `Directory.Build.props` is **0.1.0**. 0.1.0 is **neither published nor signed**: nothing is on GitHub Releases yet. The app builds, starts, and drives Voicemeeter. Installers produced before [Azure Trusted Signing](docs/SIGNATURE.md) is configured are **unsigned**, so Windows SmartScreen warns on first launch.
 
 Mixdeck is not affiliated with VB-Audio or Image-Line.
 
