@@ -99,7 +99,7 @@ Double-click **`Installer Mixdeck.cmd`** at the repository root. It does not ask
 3. Builds a self-contained Release package with Velopack, without the tests.
 4. Installs Mixdeck under `%LOCALAPPDATA%\MixdeckApp`, with Start menu and Desktop shortcuts and an entry in Settings > Apps. If Mixdeck is already installed, it closes it and applies a Velopack update. Settings are kept. Mixdeck then starts.
 
-The installed version is `<Directory.Build.props version>-local.<date>`. The first version published on GitHub (`0.1.0`) replaces it through the automatic update. After a `git pull`, run the script again.
+The installed version is `<Directory.Build.props version>-local.<date>`. When `0.1.0` is published on GitHub, it will replace this install through the automatic update. After a `git pull`, run the script again.
 
 `-RunTests` runs the unit tests before installing. `-NoPrompt` asks no questions. On failure, the Velopack log is `%LOCALAPPDATA%\velopack\velopack.log`.
 

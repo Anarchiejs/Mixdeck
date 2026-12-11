@@ -99,7 +99,7 @@ Double-cliquez sur **`Installer Mixdeck.cmd`** à la racine. Aucun droit adminis
 3. compile une version Release autonome et l'empaquette avec Velopack, sans les tests ;
 4. installe Mixdeck dans `%LOCALAPPDATA%\MixdeckApp`, avec des raccourcis Menu Démarrer et Bureau. Si Mixdeck est déjà installé, il le ferme et applique une mise à jour. Les réglages sont conservés.
 
-La version installée est `<version de Directory.Build.props>-local.<date>`. La première version publiée (`0.1.0`) la remplace par la mise à jour automatique.
+La version installée est `<version de Directory.Build.props>-local.<date>`. Quand la `0.1.0` sera publiée sur GitHub, elle remplacera cette installation par la mise à jour automatique.
 
 `-RunTests` lance les tests unitaires avant l'installation. `-NoPrompt` ne pose aucune question. En cas d'échec, le journal Velopack est `%LOCALAPPDATA%\velopack\velopack.log`.
 
