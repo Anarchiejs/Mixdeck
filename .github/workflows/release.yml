@@ -141,7 +141,8 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           shopt -s nullglob
-          files=(artifacts/*.tar.gz artifacts/*.nupkg artifacts/RELEASES)
+          # Velopack names the macOS channel files RELEASES-osx and releases.osx.json: never the Windows RELEASES.
+          files=(artifacts/*.tar.gz artifacts/*.nupkg artifacts/RELEASES-* artifacts/releases.*.json artifacts/*.pkg artifacts/*-Portable.zip)
           if [[ ${#files[@]} -eq 0 ]]; then
             echo "No release files in artifacts/." >&2
             exit 1
