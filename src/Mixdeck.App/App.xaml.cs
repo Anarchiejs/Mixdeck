@@ -66,6 +66,7 @@ public partial class App : Application
             builder.Services.AddMixdeck(_options, paths, settingsStore, DispatcherQueue.GetForCurrentThread());
             _host = builder.Build();
             _logger = GetService<ILogger<App>>();
+            ViewModels.Shared.ShellConverters.IsDemo = _options.Demo;
             _logger.LogInformation("Démarrage de Mixdeck {Version} (démo : {Demo})", GetService<IUpdateService>().CurrentVersion, _options.Demo);
             if (_options.AfterCrash)
             {

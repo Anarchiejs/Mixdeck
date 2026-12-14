@@ -53,7 +53,15 @@ Une copie lancée depuis `bin/` ne s'inscrit pas au démarrage. Les données res
 
 ## Captures d'écran
 
-Aucune capture n'est versionnée. Il faut les prendre sous Windows (le mode démo suffit) et les déposer dans [`docs/images/`](docs/images/). Fichiers attendus : `flyout.png` (`--demo --flyout`), `mixer.png` (`--demo --page=Mixer`), `rules.png` (`--demo --page=Rules`), `settings.png` (`--demo --page=Settings`), `about.png` (`--demo --page=About`). Pas de nom d'utilisateur ni de nom de périphérique personnel.
+Prises en mode démo (`--demo`) : tous les noms et niveaux sont simulés. L'interface y est en anglais, comme le README anglais.
+
+| Volet rapide (`--demo --flyout`) | Console (`--demo --page=Mixer`) |
+|---|---|
+| ![Volet rapide](docs/images/flyout.png) | ![Console](docs/images/mixer.png) |
+
+| Règles (`--demo --page=Rules`) | Réglages (`--demo --page=Settings`) | À propos (`--demo --page=About`) |
+|---|---|---|
+| ![Règles](docs/images/rules.png) | ![Réglages](docs/images/settings.png) | ![À propos](docs/images/about.png) |
 
 ## Prérequis
 
