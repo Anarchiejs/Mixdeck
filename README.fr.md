@@ -11,7 +11,7 @@
 
 Mixdeck pilote l'audio que vous utilisez. Sous Windows, c'est une application de barre des tâches (C# / .NET 10, WinUI 3, non empaquetée, x64) pour [Voicemeeter](https://vb-audio.com/Voicemeeter/). Sous macOS, le même cœur tourne dans une fenêtre Avalonia et parle à Core Audio. Voicemeeter lui-même reste réservé à Windows. Les plateformes prises en charge sont Windows et macOS.
 
-**État.** Préversion. La version d'assembly dans `Directory.Build.props` est **0.1.0**. La 0.1.0 n'est **ni publiée ni signée** : aucune publication GitHub Releases n'existe encore. L'application compile, démarre et pilote Voicemeeter. Tant que la [signature Azure Trusted Signing](docs/SIGNATURE.md) n'est pas configurée, l'installateur n'est **pas signé** : SmartScreen avertit au premier lancement.
+**État.** La 0.1.0 est la première version publiée, sur [GitHub Releases](https://github.com/Anarchiejs/Mixdeck/releases). Elle n'est **pas encore signée**. Tant que la [signature Azure Trusted Signing](docs/SIGNATURE.md) n'est pas configurée, l'installateur n'est **pas signé** : SmartScreen avertit au premier lancement.
 
 Mixdeck n'est pas affilié à VB-Audio ni à Image-Line.
 
@@ -107,7 +107,7 @@ Double-cliquez sur **`Installer Mixdeck.cmd`** à la racine. Aucun droit adminis
 3. compile une version Release autonome et l'empaquette avec Velopack, sans les tests ;
 4. installe Mixdeck dans `%LOCALAPPDATA%\MixdeckApp`, avec des raccourcis Menu Démarrer et Bureau. Si Mixdeck est déjà installé, il le ferme et applique une mise à jour. Les réglages sont conservés.
 
-La version installée est `<version de Directory.Build.props>-local.<date>`. Quand la `0.1.0` sera publiée sur GitHub, elle remplacera cette installation par la mise à jour automatique.
+La version installée est `<version de Directory.Build.props>-local.<date>`. Une version publiée sur GitHub remplace cette installation par la mise à jour automatique quand son numéro est plus élevé.
 
 `-RunTests` lance les tests unitaires avant l'installation. `-NoPrompt` ne pose aucune question. En cas d'échec, le journal Velopack est `%LOCALAPPDATA%\velopack\velopack.log`.
 

@@ -11,7 +11,7 @@
 
 Mixdeck controls the audio you are using. On Windows it is a tray app (C# / .NET 10, WinUI 3, unpackaged, x64) for [Voicemeeter](https://vb-audio.com/Voicemeeter/). On macOS the same core runs in an Avalonia window and talks to Core Audio. Voicemeeter itself stays Windows-only. Supported platforms are Windows and macOS.
 
-**Status.** Pre-release. The assembly version in `Directory.Build.props` is **0.1.0**. 0.1.0 is **neither published nor signed**: nothing is on GitHub Releases yet. The app builds, starts, and drives Voicemeeter. Installers produced before [Azure Trusted Signing](docs/SIGNATURE.md) is configured are **unsigned**, so Windows SmartScreen warns on first launch.
+**Status.** 0.1.0 is the first release, on [GitHub Releases](https://github.com/Anarchiejs/Mixdeck/releases). It is **not signed** yet. Installers produced before [Azure Trusted Signing](docs/SIGNATURE.md) is configured are **unsigned**, so Windows SmartScreen warns on first launch.
 
 Mixdeck is not affiliated with VB-Audio or Image-Line.
 
@@ -107,7 +107,7 @@ Double-click **`Installer Mixdeck.cmd`** at the repository root. It does not ask
 3. Builds a self-contained Release package with Velopack, without the tests.
 4. Installs Mixdeck under `%LOCALAPPDATA%\MixdeckApp`, with Start menu and Desktop shortcuts and an entry in Settings > Apps. If Mixdeck is already installed, it closes it and applies a Velopack update. Settings are kept. Mixdeck then starts.
 
-The installed version is `<Directory.Build.props version>-local.<date>`. When `0.1.0` is published on GitHub, it will replace this install through the automatic update. After a `git pull`, run the script again.
+The installed version is `<Directory.Build.props version>-local.<date>`. A published release on GitHub replaces this install through the automatic update when its version is higher. After a `git pull`, run the script again.
 
 `-RunTests` runs the unit tests before installing. `-NoPrompt` asks no questions. On failure, the Velopack log is `%LOCALAPPDATA%\velopack\velopack.log`.
 
