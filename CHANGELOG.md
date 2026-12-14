@@ -17,6 +17,7 @@ Not published and not signed. The date is when this section was written, not a r
 
 ### Added
 
+- README screenshots of the quick panel, mixer, rules, settings and About pages, taken in demo mode. In demo mode the status pill reads "Demo (simulated)" instead of "Connected".
 - First-launch assistant, four Banana presets (Call, Game, Music, Stream), rule actions for bus gain, strip mute, and routing an application, hotkey conflict detection, application search, and a redacted crash-report copy. The on-screen display follows the UI language. Meter peak hold stays 1.5 seconds, including the control gallery.
 - macOS pages for profiles, rules, and hotkey capture. A failed settings write is reported instead of shown as saved.
 - The Windows installer asks before installing loopMIDI, creating MIDI ports, registering loopMIDI at login, or writing FL Studio's MIDI settings. A local package version includes the seconds. `dotnet-install.ps1` is checked against a pinned SHA-256 before it runs.

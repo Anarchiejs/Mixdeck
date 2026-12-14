@@ -1335,6 +1335,9 @@
   <data name="Core_PresetOffName" xml:space="preserve">
     <value>Aucun</value>
   </data>
+  <data name="CS_078_Demo" xml:space="preserve">
+    <value>Démo (simulée)</value>
+  </data>
   <data name="CS_078" xml:space="preserve">
     <value>Connecté</value>
   </data>

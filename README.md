@@ -53,7 +53,15 @@ A copy launched from `bin/` does not register itself for login. Data stays on th
 
 ## Screenshots
 
-Screenshots are not in the repository yet. Capture them on Windows (demo mode is enough) and put them in [`docs/images/`](docs/images/). Expected files: `flyout.png` (`--demo --flyout`), `mixer.png` (`--demo --page=Mixer`), `rules.png` (`--demo --page=Rules`), `settings.png` (`--demo --page=Settings`), `about.png` (`--demo --page=About`). Do not include a user name or a personal device name.
+Taken in demo mode (`--demo`), so every name and level below is simulated.
+
+| Quick panel (`--demo --flyout`) | Mixer (`--demo --page=Mixer`) |
+|---|---|
+| ![Quick panel](docs/images/flyout.png) | ![Mixer](docs/images/mixer.png) |
+
+| Rules (`--demo --page=Rules`) | Settings (`--demo --page=Settings`) | About (`--demo --page=About`) |
+|---|---|---|
+| ![Rules](docs/images/rules.png) | ![Settings](docs/images/settings.png) | ![About](docs/images/about.png) |
 
 ## Requirements
 

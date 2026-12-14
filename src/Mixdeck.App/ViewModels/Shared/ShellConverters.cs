@@ -10,5 +10,9 @@ public static class ShellConverters
     public static Brush ConnectionBrush(bool connected) =>
         (Brush)Application.Current.Resources[connected ? "SystemFillColorSuccessBrush" : "SystemFillColorCautionBrush"];
 
-    public static string ConnectionShort(bool connected) => connected ? Strings.Get("CS_078") : Strings.Get("CS_079");
+    /// <summary>Vrai avec --demo : l'état de connexion dit alors que le moteur est simulé.</summary>
+    public static bool IsDemo { get; set; }
+
+    public static string ConnectionShort(bool connected) =>
+        connected ? Strings.Get(IsDemo ? "CS_078_Demo" : "CS_078") : Strings.Get("CS_079");
 }
